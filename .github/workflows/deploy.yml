@@ -12,17 +12,20 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: CareClockWeb
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
 
       - name: Deploy CareClockWeb
-        run: npx --yes netlify-cli@latest deploy --prod --dir=CareClockWeb
+        run: npx --yes netlify-cli@latest deploy --prod --dir .
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: 8922c362-11c3-4ca5-8def-2ed29c9641b1
