@@ -1,0 +1,30 @@
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Netlify CLI local state
+.netlify/
+
+# Android build artifacts (the built APK is kept in CareClockAndroid/)
+CareClockAndroid/.gradle/
+CareClockAndroid/.kotlin/
+CareClockAndroid/build/
+CareClockAndroid/app/build/
+CareClockAndroid/local.properties
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (if tooling is ever added)
+node_modules/
+npm-debug.log*

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Care Clock</string>
+    <string name="channel_name">Medicine reminders</string>
+    <string name="channel_description">Alarms when it is time to take a medicine</string>
+</resources>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c2338">
+  <meta name="description" content="Care Clock — a calm, private medicine reminder for you and your family.">
+  <title>Care Clock</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/overlays.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#home" data-tab="home">
+        <span class="brand-mark" data-icon="clock"></span>
+        <span class="brand-text">
+          <strong>Care Clock</strong>
+          <small>Medicine companion</small>
+        </span>
+      </a>
+
+      <nav class="side-nav" aria-label="Main">
+        <button class="nav-link" data-tab="home"><span class="nav-ico" data-icon="home"></span><span>Home</span></button>
+        <button class="nav-link" data-tab="medicines"><span class="nav-ico" data-icon="pill"></span><span>Medicines</span></button>
+        <button class="nav-link" data-tab="history"><span class="nav-ico" data-icon="history"></span><span>History</span></button>
+        <button class="nav-link" data-tab="family"><span class="nav-ico" data-icon="users"></span><span>Family</span></button>
+        <button class="nav-link" data-tab="settings"><span class="nav-ico" data-icon="settings"></span><span>Settings</span></button>
+      </nav>
+
+      <div class="side-foot">
+        <button class="family-chip" id="familyChip" type="button" data-action="open-family">
+          <span data-icon="users"></span><span>Family off</span>
+        </button>
+        <p class="side-note">Works offline. Everything stays on this device.</p>
+      </div>
+    </aside>
+
+    <div class="stage">
+      <header class="topbar">
+        <a class="brand brand-sm" href="#home" data-tab="home">
+          <span class="brand-mark" data-icon="clock"></span>
+          <span class="brand-text"><strong>Care Clock</strong></span>
+        </a>
+        <div class="top-actions">
+          <button class="family-chip compact" id="familyChipTop" type="button" data-action="open-family">
+            <span data-icon="users"></span><span>Family off</span>
+          </button>
+          <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
+        </div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+
+      <nav class="tabbar" aria-label="Main">
+        <button class="tab" data-tab="home"><span class="nav-ico" data-icon="home"></span><span class="tab-label">Home</span></button>
+        <button class="tab" data-tab="medicines"><span class="nav-ico" data-icon="pill"></span><span class="tab-label">Meds</span></button>
+        <button class="tab" data-tab="history"><span class="nav-ico" data-icon="history"></span><span class="tab-label">History</span></button>
+        <button class="tab" data-tab="family"><span class="nav-ico" data-icon="users"></span><span class="tab-label">Family</span></button>
+        <button class="tab" data-tab="settings"><span class="nav-ico" data-icon="settings"></span><span class="tab-label">Settings</span></button>
+      </nav>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <div id="alarmRoot"></div>
+
+  <noscript><p style="padding:24px;font-family:system-ui">Care Clock needs JavaScript enabled.</p></noscript>
+
+  <script src="js/icons.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/wizard.js"></script>
+  <script src="js/alarm.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
