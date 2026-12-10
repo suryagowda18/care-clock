@@ -153,3 +153,7 @@ Radii: 22 px cards, 14 px controls. Motion respects `prefers-reduced-motion`.
 
 Care Clock is a reminder aid, not a medical device. Always follow the
 instructions from your doctor or pharmacist.
+
+## License
+
+Released under the [MIT License](../LICENSE).
