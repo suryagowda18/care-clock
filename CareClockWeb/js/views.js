@@ -5,6 +5,7 @@
   "use strict";
 
   var hist = { status: "all", med: "all", range: "30" };
+  var ANDROID_APK = "https://github.com/suryagowda18/care-clock/releases/latest/download/CareClock-debug.apk";
 
   function esc(s) { return App.esc(s); }
   function ico(n, c) { return Icons.svg(n, c); }
@@ -392,6 +393,9 @@
           '<p>Care Clock keeps medicine reminders in one calm place: today\'s schedule, full history, food rules and photos, with optional family control.</p>' +
           '<p><strong>Private by design.</strong> Everything is stored in this browser (localStorage). Nothing is uploaded and the app works offline once loaded.</p>' +
           '<p><strong>Good to know.</strong> Reminders fire while Care Clock is open in a tab. Adding the app to your home screen keeps it a tap away. This is a reminder aid — always follow your doctor\'s instructions.</p>' +
+          '<div class="setting-row about-app"><div class="setting-copy"><strong>Android app</strong>' +
+            '<small>Native app for alarms even when it is fully closed. Download the APK, then open it on your phone to install.</small></div>' +
+            '<a class="btn ghost sm" href="' + ANDROID_APK + '" rel="noopener">' + ico("download") + " APK</a></div>" +
           '<p class="version-line">Version 1.0 · Web edition · Made for families</p>' +
         "</div>" +
 

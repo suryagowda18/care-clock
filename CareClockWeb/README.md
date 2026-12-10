@@ -6,6 +6,8 @@ servers. Everything stays on the device.
 
 **Live site:** <https://care-clock-app.netlify.app>
 **Netlify project:** <https://app.netlify.com/projects/care-clock-app>
+**Source:** <https://github.com/suryagowda18/care-clock>
+**Android app:** [download APK](https://github.com/suryagowda18/care-clock/releases/latest/download/CareClock-debug.apk)
 
 ![Care Clock](assets/icon.svg)
 
@@ -66,6 +68,24 @@ reminds you while it is open in a tab or installed as an app window. Keep it
 open (a background tab is enough for the in-app alarm; notifications depend on
 browser permission and power settings). For truly closed-app alarms, the native
 Android build in `../CareClockAndroid/` is the right tool.
+
+## Android app
+
+The native Android build lives in [`../CareClockAndroid/`](../CareClockAndroid/).
+Download the ready-to-install APK from the
+[latest release](https://github.com/suryagowda18/care-clock/releases/latest/download/CareClock-debug.apk),
+copy it to your phone and open it to install. The native app rings alarms even
+when it has been fully closed.
+
+## Deploying
+
+Every push to `main` deploys this folder to Netlify through the GitHub Actions
+workflow in `../.github/workflows/deploy.yml`. To deploy by hand:
+
+```powershell
+cd CareClockWeb
+npx netlify-cli deploy --prod --dir .
+```
 
 ## Family PIN
 

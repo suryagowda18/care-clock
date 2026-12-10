@@ -1,5 +1,5 @@
 /* Care Clock — offline cache */
-var CACHE = "careclock-v2";
+var CACHE = "careclock-v3";
 var ASSETS = [
   "./",
   "./index.html",

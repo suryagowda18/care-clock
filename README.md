@@ -5,6 +5,7 @@ the Care Clock project: a polished web app, a native Android build, and an early
 Python desktop prototype.
 
 **Live site:** <https://care-clock-app.netlify.app>
+**Android app:** [download APK](https://github.com/suryagowda18/care-clock/releases/latest/download/CareClock-debug.apk)
 
 ## What's inside
 
@@ -42,8 +43,9 @@ storage reliable and enables offline caching/install.
 
 ## Deploy
 
-The web app is deployed to Netlify from `CareClockWeb/` using `netlify.toml`
-(security headers, caching, manifest MIME type). To publish changes:
+Every push to `main` deploys `CareClockWeb/` to Netlify through
+`.github/workflows/deploy.yml` (using the `NETLIFY_AUTH_TOKEN` repository
+secret). To deploy by hand:
 
 ```powershell
 cd CareClockWeb
